@@ -10,3 +10,18 @@ The satellite trajectory is numerically propagated using SciPy's high-accuracy s
 In addition to visualization, the project incorporates numerical validation techniques to evaluate the accuracy and consistency of the orbital propagation by monitoring the conservation of specific orbital energy, specific angular momentum, and orbital eccentricity throughout the simulation. <br><br>
 The simulator supports both circular and elliptical orbital configurations, including highly elliptical orbits such as Molniya-type orbits.
 ## Key Feature
+- **Keplerian Orbital Elements:** Define orbital eccentricity, periapsis altitude, inclination, RAAN, argument of periapsis, and initial true anomaly.
+- **Orbital Mechanics Calculations:** Compute semi-major axis, semi-minor axis, semi-latus rectum, apoapsis and periapsis distances, orbital velocities, specific orbital energy, and orbital period.
+- **Coordinate Transformation:** Convert orbital position and velocity vectors from the PQW frame to the ECI frame.
+- **Numerical Orbit Propagation:** Solve the nonlinear two-body equations of motion using SciPy's DOP853 integration method.
+- **3D Orbit Visualization:** Visualize Earth and the satellite's complete orbital trajectory in an Earth-centred inertial coordinate system.
+- **Satellite Animation:** Animate satellite motion along its orbital trajectory with a dynamically updated trajectory trail and simulation time.
+- **Automatic GIF Export:** Generate and save the satellite orbit animation automatically.
+- **Numerical Validation:** Monitor relative specific energy error, relative angular momentum error, and absolute eccentricity variation to assess numerical accuracy.
+
+## Technologies & Libraries
+- **Python & GPT** - Core Logic, Algortithhm, Advance Simulation Script.
+- **NumPy** – Numerical computations and vector operations.
+- **SciPy** – Numerical integration of orbital equations of motion.
+- **Matplotlib** – 3D visualization and satellite animation.
+- **Pillow** – GIF generation and export.
