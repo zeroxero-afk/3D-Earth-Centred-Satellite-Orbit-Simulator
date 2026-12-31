@@ -30,3 +30,5 @@ The simulator supports both circular and elliptical orbital configurations, incl
 - **SciPy** – Numerical integration of orbital equations of motion.
 - **Matplotlib** – 3D visualization and satellite animation.
 - **Pillow** – GIF generation and export.
+
+#Samples
