@@ -2,6 +2,11 @@
 
 This is a Python-based 3D satellite orbit simulator implementing Keplerian orbital elements, PQW-to-ECI transformations, numerical two-body propagation, orbital visualization, animation, and numerical validation.
 
+## Project Objective
+The primary objective of this project is to strengthen the practical understanding of orbital mechanics, coordinate transformations, numerical integration, and computational satellite trajectory visualization.
+
+It also establishes a foundation for future development of more advanced space mission analysis and trajectory optimization tools.
+
 ## Project Overview
 
 **3D Satellite Orbit Simulator** is a Python-based orbital mechanics simulation project developed to model, numerically propagate, and visualize satellite motion around Earth in three-dimensional space.<br> <br>
