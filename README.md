@@ -25,7 +25,7 @@ The simulator supports both circular and elliptical orbital configurations, incl
 - **Numerical Validation:** Monitor relative specific energy error, relative angular momentum error, and absolute eccentricity variation to assess numerical accuracy.
 
 ## Technologies & Libraries
-- **Python & GPT** - Core Logic, Algortithhm, Advance Simulation Script.
+- **Python & GPT** - Core programming, Core Logic Development, Algorithmic Guidance, Code Optimization, Debugging, Advance Simulation Script.
 - **NumPy** – Numerical computations and vector operations.
 - **SciPy** – Numerical integration of orbital equations of motion.
 - **Matplotlib** – 3D visualization and satellite animation.
@@ -42,7 +42,7 @@ Dynamic representation of the satellite's motion in the orbital plane
 3D visualization of an elliptical orbit
 <img width="1000" height="800" alt="satellite_orbit_2" src="https://github.com/user-attachments/assets/813f6606-a915-41d1-a093-76e6c2609ee3" />
 
-Author: Md Mahfujur Rahman
+**Author**: Md Mahfujur Rahman
 
 
 
