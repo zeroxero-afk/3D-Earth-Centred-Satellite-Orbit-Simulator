@@ -31,4 +31,7 @@ The simulator supports both circular and elliptical orbital configurations, incl
 - **Matplotlib** – 3D visualization and satellite animation.
 - **Pillow** – GIF generation and export.
 
-#Samples
+# Samples
+## 1. 2D Orbit Animation
+Dynamic representation of the satellite's motion in the orbital plane
+<img width="900" height="700" alt="elliptical_orbit" src="https://github.com/user-attachments/assets/937267fd-6ad4-4ec4-8bf4-4687a2bb3251" />
