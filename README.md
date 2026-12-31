@@ -35,3 +35,14 @@ The simulator supports both circular and elliptical orbital configurations, incl
 ## 1. 2D Orbit Animation
 Dynamic representation of the satellite's motion in the orbital plane
 <img width="900" height="700" alt="elliptical_orbit" src="https://github.com/user-attachments/assets/937267fd-6ad4-4ec4-8bf4-4687a2bb3251" />
+## 2. 3D Satellite Orbit Around Earth
+3D visualization of an elliptical orbit(e=0.737, Inclination= 63.4, Argument= 270, Periapsis Height= 600km)
+<img width="1536" height="760" alt="Figure_3" src="https://github.com/user-attachments/assets/925cc497-e3a0-4076-b67b-c7354b9990bb" />
+## 3. 3D Satellite Orbit Animation Around Earth
+3D visualization of an elliptical orbit
+<img width="1000" height="800" alt="satellite_orbit_2" src="https://github.com/user-attachments/assets/813f6606-a915-41d1-a093-76e6c2609ee3" />
+
+Author: Md Mahfujur Rahman
+
+
+
